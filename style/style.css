@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'PT Mono';
+    src: url('../font/PTMono-Regular.eot');
+    src: url('../font/PTMono-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../font/PTMono-Regular.woff2') format('woff2'),
+        url('../font/PTMono-Regular.woff') format('woff'),
+        url('../font/PTMono-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
